@@ -9,5 +9,4 @@ COPY init.sh /docker-entrypoint-initdb.d/init.sh
 RUN chmod +x /docker-entrypoint-initdb.d/init.sh && \
     chown postgres:postgres /docker-entrypoint-initdb.d/init.sql.template /docker-entrypoint-initdb.d/init.sh
 
-
 CMD ["postgres", "-c", "config_file=/etc/postgresql/postgresql.conf"]

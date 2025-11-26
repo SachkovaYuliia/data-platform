@@ -10,5 +10,4 @@ COPY iris_data.csv /tmp/iris_data.csv
 RUN chmod +x /docker-entrypoint-initdb.d/init.sh && \
     chown postgres:postgres /docker-entrypoint-initdb.d/init.sql.template /docker-entrypoint-initdb.d/init.sh
 
-
 CMD ["postgres", "-c", "config_file=/etc/postgresql/postgresql.conf"]
