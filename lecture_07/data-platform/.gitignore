@@ -1,0 +1,61 @@
+# =========================
+# Python
+# =========================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+.venv/
+venv/
+
+# =========================
+# Airflow
+# =========================
+airflow/logs/
+airflow/*.db
+airflow/airflow.cfg
+airflow/webserver_config.py
+airflow/__pycache__/
+airflow/plugins/__pycache__/
+
+# =========================
+# dbt
+# =========================
+**/dbt_packages/
+**/target/
+dbt/logs/
+airflow/dags/dbt/homework/seeds/__pycache__/
+
+# =========================
+# Docker
+# =========================
+*.log
+docker-compose.override.yml
+
+# =========================
+# Jupyter
+# =========================
+.ipynb_checkpoints/
+
+# =========================
+# ML artifacts
+# =========================
+ml_models/
+ml_results/
+models/
+inference_results/
+
+# =========================
+# OS / IDE
+# =========================
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# =========================
+# Environment
+.env
