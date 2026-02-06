@@ -1,0 +1,13 @@
+# Python / Jupyter
+.ipynb_checkpoints/
+__pycache__/
+
+# Spark
+lecture_14/data/output/
+*.crc
+
+# Env
+.venv/
+venv/
+.env
+.DS_Store
