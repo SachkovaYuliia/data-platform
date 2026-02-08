@@ -59,6 +59,21 @@ services:
       - ./spark-logs:/opt/spark/spark-events
     networks:
       - spark
+  spark-worker-2:
+    container_name: spark-worker-2
+    image: spark-image
+    entrypoint: ['/opt/spark/entrypoint.sh', 'worker']
+    depends_on:
+      - spark-master
+    env_file:
+      - ./spark-base/.env.spark
+    volumes:
+      - shared-workspace:/opt/workspace
+      - ./scripts:/opt/spark/scripts
+      - ./data:/opt/workspace/data
+      - ./spark-logs:/opt/spark/spark-events
+    networks:
+      - spark
 
 
 networks:
